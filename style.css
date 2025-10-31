@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #24353f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 15px;
+}
+
+.container {
+  background: #24353f;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #17a2b8;
+  font-size: 35px;
+}
+
+p {
+  color: white;
+  font-size: 13px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  background-color: #24353f;
+  color: white;
+}
+
+button {
+  color: #17a2b8;
+  border: 1px solid #17a2b8;
+  padding: 9px;
+width: 93.5%;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #24353f;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #2d2dd9;
+  color: white;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin: 0;
+}
+
+.switch {
+  margin-top: 15px;
+}
+
+#logoutBtn {
+  background-color: crimson;
+  border: none;
+}
+
+#logoutBtn:hover {
+  background-color: rgb(190, 0, 50);
+}
+
+.hidden {
+  display: none;
+}
+
+a:-webkit-any-link {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+a:-webkit-any-link:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+/* ✅ الجزء المسؤول عن الريسبونسڤ */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+    width: 100%;
+  }
+
+  input, button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    padding-top: 50px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 12px;
+  }
+
+  .container {
+    padding: 20px 15px;
+    border-radius: 15px;
+  }
+}
